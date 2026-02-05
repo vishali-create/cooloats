@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Header */
+.header {
+  background: #2f6fa3;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Page Layout */
+.page {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Recipe Box */
+.recipe-box {
+  background: white;
+  padding: 25px;
+  width: 70%;
+  border: 1px solid #ccc;
+}
+
+/* Sticky Print */
+.print {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.print button {
+  background: #4b90c4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+/* Products */
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shop-btn {
+  background: #4b90c4;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+}
+
+/* Product Images (Flexbox) */
+.products {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.product {
+  text-align: center;
+}
+
+.product img {
+  width: 120px;
+  height: auto;
+}
+
+/* RESPONSIVE – 500px */
+@media (max-width: 500px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .recipe-box {
+    width: 100%;
+  }
+
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+}
